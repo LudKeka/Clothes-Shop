@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ZIZU WEAR | Hyrja</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <a href="index.html" class="logo">ZIZU WEAR</a>
+    <nav>
+      <ul>
+        <li><a href="index.html">Ballina</a></li>
+        <li><a href="products.html">Koleksioni</a></li>
+        <li><a href="about.html">Rreth Nesh</a></li>
+        <li><a href="login.html" class="active">Hyrja</a></li>
+        <li><a href="register.html">Regjistrimi</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="form-section">
+      <h2>Kyçu në Llogari</h2>
+      <form id="loginForm">
+        <div class="form-group">
+          <label for="loginEmail">Email:</label>
+          <input type="email" id="loginEmail" required placeholder="Shkruani email-in...">
+        </div>
+
+        <div class="form-group">
+          <label for="loginPassword">Fjalëkalimi:</label>
+          <div class="password-wrapper">
+            <input type="password" id="loginPassword" required placeholder="Shkruani fjalëkalimin...">
+            <button type="button" class="btn toggle-pass" data-target="loginPassword">Shfaq</button>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label class="inline-options">
+            <input type="checkbox"> Më mbaj të kyçur
+          </label>
+        </div>
+
+        <button type="submit" class="btn full-btn">Hyr</button>
+        <p class="form-footer-text">
+          Nuk ke llogari? <a href="register.html">Regjistrohu këtu</a>
+        </p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 ZIZU WEAR. Të gjitha të drejtat e rezervuara.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
