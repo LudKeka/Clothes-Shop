@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ZIZU WEAR | Regjistrimi</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <a href="index.html" class="logo">ZIZU WEAR</a>
+    <nav>
+      <ul>
+        <li><a href="index.html">Ballina</a></li>
+        <li><a href="products.html">Koleksioni</a></li>
+        <li><a href="about.html">Rreth Nesh</a></li>
+        <li><a href="login.html">Hyrja</a></li>
+        <li><a href="register.html" class="active">Regjistrimi</a></li>
+      </ul>
+    </nav>
+  </header>
+  
+  <main class="auth-main">
+    <section class="form-section">
+      <h2>Krijo Llogari</h2>
+      <form id="registerForm">
+        <div class="form-group">
+          <label for="fullname">Emri dhe Mbiemri:</label>
+          <input type="text" id="fullname" required placeholder="Shkruani emrin dhe mbiemrin...">
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email:</label>
+          <input type="email" id="email" required placeholder="Shkruani email-in...">
+        </div>
+
+        <div class="form-group">
+          <label for="regPassword">Fjalëkalimi:</label>
+          <div class="password-wrapper">
+            <input type="password" id="regPassword" required placeholder="Shkruani fjalëkalimin...">
+            <button type="button" class="btn toggle-pass" data-target="regPassword">Shfaq</button>
+          </div>
+        </div>
