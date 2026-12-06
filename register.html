@@ -20,25 +20,67 @@
       </ul>
     </nav>
   </header>
-  
+
   <main class="auth-main">
-    <section class="form-section">
+    <section class="auth-box">
       <h2>Krijo Llogari</h2>
-      <form id="registerForm">
+      <form action="#" method="post">
         <div class="form-group">
           <label for="fullname">Emri dhe Mbiemri:</label>
-          <input type="text" id="fullname" required placeholder="Shkruani emrin dhe mbiemrin...">
+          <input type="text" id="fullname" name="fullname" placeholder="Shkruani emrin dhe mbiemrin..." required>
         </div>
 
         <div class="form-group">
-          <label for="email">Email:</label>
-          <input type="email" id="email" required placeholder="Shkruani email-in...">
+          <label for="reg-email">Email:</label>
+          <input type="email" id="reg-email" name="email" placeholder="Shkruani email-in..." required>
         </div>
 
         <div class="form-group">
-          <label for="regPassword">Fjalëkalimi:</label>
+          <label for="reg-password">Fjalëkalimi:</label>
           <div class="password-wrapper">
-            <input type="password" id="regPassword" required placeholder="Shkruani fjalëkalimin...">
-            <button type="button" class="btn toggle-pass" data-target="regPassword">Shfaq</button>
+            <input type="password" id="reg-password" name="password" placeholder="Shkruani fjalëkalimin..." required>
+            <button type="button" class="toggle-password">Shfaq</button>
           </div>
         </div>
+
+        <div class="form-group">
+          <label for="city">Qyteti:</label>
+          <select id="city" name="city" required>
+            <option value="">Zgjidhni qytetin...</option>
+            <option value="prishtine">Prishtinë</option>
+            <option value="tirane">Tiranë</option>
+            <option value="shkup">Shkup</option>
+            <option value="prizren">Prizren</option>
+            <option value="peje">Pejë</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>Gjinia:</label>
+          <div class="inline-options">
+            <label><input type="radio" name="gender" value="mashkull" required> Mashkull</label>
+            <label><input type="radio" name="gender" value="femer"> Femër</label>
+          </div>
+        </div>
+
+        <div class="form-group checkbox-group">
+          <label>
+            <input type="checkbox" name="terms" required> Pajtohem me kushtet e përdorimit
+          </label>
+        </div>
+
+        <button type="submit" class="btn full-btn">Regjistrohu</button>
+        <p class="form-footer-text">
+          Ke llogari? <a href="login.html">Kyçu këtu</a>
+        </p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 ZIZU WEAR. Të gjitha të drejtat e rezervuara.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
