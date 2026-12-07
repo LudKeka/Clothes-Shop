@@ -3,74 +3,73 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Regjistrimi - ZIZU WEAR</title>
-  <link rel="stylesheet" href="style.css">
+  <title>ZIZU WEAR | Regjistrimi</title>
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <header class="navbar">
+
+  <header>
     <a href="index.html" class="logo">ZIZU WEAR</a>
-    <nav class="nav-links">
-      <a href="index.html">Ballina</a>
-      <a href="koleksioni.html">Koleksioni</a>
-      <a href="rreth-nesh.html">Rreth Nesh</a>
-      <a href="hyrja.html">Hyrja</a>
-      <a href="regjistrimi.html" class="active">Regjistrimi</a>
+    <nav>
+      <ul>
+        <li><a href="index.html">Ballina</a></li>
+        <li><a href="products.html">Koleksioni</a></li>
+        <li><a href="about.html">Rreth Nesh</a></li>
+        <li><a href="login.html">Hyrja</a></li>
+        <li><a href="register.html" class="active">Regjistrimi</a></li>
+      </ul>
     </nav>
   </header>
 
-  <main class="auth-wrapper">
-    <section class="auth-card">
-      <h1>Krijo Llogari</h1>
+  <main class="auth-main">
+    <section class="auth-box">
+      <h2>Krijo Llogari</h2>
 
       <form id="registerForm">
         <div class="form-group">
           <label for="emri">Emri dhe Mbiemri:</label>
-          <input type="text" id="emri" placeholder="Shkruani emrin dhe mbiemrin" required>
+          <input type="text" id="emri" placeholder="Shkruani emrin dhe mbiemrin..." required>
         </div>
 
         <div class="form-group">
           <label for="email">Email:</label>
-          <input type="email" id="email" placeholder="Shkruani email-in" required>
+          <input type="email" id="email" placeholder="Shkruani email-in..." required>
         </div>
 
         <div class="form-group">
           <label for="password">Fjalëkalimi:</label>
-          <div class="password-row">
-            <input type="password" id="password" placeholder="Shkruani fjalëkalimin" required>
-            <button type="button" id="togglePassword" class="btn-show">Shfaq</button>
+          <div class="password-wrapper">
+            <input type="password" id="password" placeholder="Shkruani fjalëkalimin..." required>
+            <button type="button" id="togglePassword" class="toggle-password">Shfaq</button>
           </div>
         </div>
 
         <div class="form-group">
           <label>Preferenca e veshjeve:</label>
-          <div class="radio-group">
+          <div class="inline-options">
             <label><input type="radio" name="preferenca" value="meshkuj" checked> Meshkuj</label>
             <label><input type="radio" name="preferenca" value="femra"> Femra</label>
             <label><input type="radio" name="preferenca" value="unisex"> Unisex</label>
           </div>
         </div>
 
-        <div class="checkbox-group">
-          <input type="checkbox" id="kushtet" required>
-          <label for="kushtet">Pranoj kushtet e përdorimit</label>
+        <div class="form-group checkbox-group">
+          <label>
+            <input type="checkbox" id="kushtet" required> Pranoj kushtet e përdorimit
+          </label>
         </div>
 
-        <button type="submit" class="btn-submit">Regjistrohu</button>
+        <button type="submit" class="btn full-btn">Regjistrohu</button>
       </form>
 
-      <p class="auth-switch">Ke llogari? <a href="hyrja.html">Kyçu këtu</a></p>
+      <p class="form-footer-text">Ke llogari? <a href="login.html">Kyçu këtu</a></p>
     </section>
   </main>
 
-  <script>
-    const passwordInput = document.getElementById('password');
-    const toggleBtn = document.getElementById('togglePassword');
+  <footer>
+    <p>&copy; 2026 ZIZU WEAR. Të gjitha të drejtat e rezervuara.</p>
+  </footer>
 
-    toggleBtn.addEventListener('click', () => {
-      const isPassword = passwordInput.type === 'password';
-      passwordInput.type = isPassword ? 'text' : 'password';
-      toggleBtn.textContent = isPassword ? 'Fshih' : 'Shfaq';
-    });
-  </script>
+  <script src="js/main.js"></script>
 </body>
 </html>
