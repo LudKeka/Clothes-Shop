@@ -7,7 +7,8 @@
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <header>
+
+  <header>
     <a href="index.html" class="logo">ZIZU WEAR</a>
     <nav>
       <ul>
@@ -19,28 +20,96 @@
       </ul>
     </nav>
   </header>
-  
-  <main>
-    <!-- Slider Interaktiv -->
-    <section class="slider-container">
-      <div class="slide active" style="background-image: url('https://images.unsplash.com/photo-1523381210434-271e8be1f52b?auto=format&fit=crop&w=1200&q=80');">
-        <div class="slide-content">
-          <h1>Koleksioni Vjeshtë / Dimër</h1>
-          <p>Stil minimal dhe materiale 100% pambuk organik.</p><br>
-          <a href="products.html" class="btn">Shiko Produktet</a>
+
+  <main class="home-main">
+    <section class="hero-banner">
+      <div class="hero-content">
+        <div class="slide active">
+          <div class="slide-content">
+            <h1>Koleksioni Vjeshtë / Dimër</h1>
+            <p>Stil minimal dhe materiale 100% pambuk organik.</p><br>
+            <a href="products.html" class="btn">Shiko Produktet</a>
+          </div>
         </div>
-      </div>
-      <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?auto=format&fit=crop&w=1200&q=80');">
-        <div class="slide-content">
-          <h1>Streetwear Essentials</h1>
-          <p>Hoodies dhe T-shirts oversize për rehati maksimale.</p><br>
-          <a href="products.html" class="btn">Blej Tani</a>
+
+        <div class="slide">
+          <div class="slide-content">
+            <h1>Streetwear Essentials</h1>
+            <p>Hoodies dhe T-shirts oversize për rehati maksimale.</p><br>
+            <a href="products.html" class="btn">Blej Tani</a>
+          </div>
         </div>
-      </div>
-      <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?auto=format&fit=crop&w=1200&q=80');">
-        <div class="slide-content">
-          <h1>Zbritje deri në 30%</h1>
-          <p>Për anëtarët e regjistruar në platformën tonë.</p><br>
-          <a href="register.html" class="btn">Regjistrohu</a>
+
+        <div class="slide">
+          <div class="slide-content">
+            <h1>Zbritje deri në 30%</h1>
+            <p>Për anëtarët e regjistruar në platformën tonë.</p><br>
+            <a href="register.html" class="btn">Regjistrohu</a>
+          </div>
         </div>
+
+        <button class="slider-btn prev" id="prevSlide">&#10094;</button>
+        <button class="slider-btn next" id="nextSlide">&#10095;</button>
       </div>
+    </section>
+
+    <section class="featured-section">
+      <h2 class="section-title">Më të Shiturat</h2>
+      <div class="products-grid">
+        <article class="product-card">
+          <img src="images/white-tee.jpg" alt="Zizu Classic White Tee">
+          <div class="product-info">
+            <h3>Zizu Classic White Tee</h3>
+            <p>100% Pambuk Heavyweight</p>
+            <strong>25.00 €</strong>
+            <a href="products.html" class="btn">Shiko në Koleksion</a>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <img src="images/black-hoodie.jpg" alt="Zizu Noir Oversized Hoodie">
+          <div class="product-info">
+            <h3>Zizu Noir Oversized Hoodie</h3>
+            <p>Brendësi e butë fleece</p>
+            <strong>45.00 €</strong>
+            <a href="products.html" class="btn">Shiko në Koleksion</a>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <img src="images/cargo-pants.jpg" alt="Zizu Urban Cargo Pants">
+          <div class="product-info">
+            <h3>Zizu Urban Cargo Pants</h3>
+            <p>Prerje moderne streetwear</p>
+            <strong>40.00 €</strong>
+            <a href="products.html" class="btn">Shiko në Koleksion</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="perks-bar">
+      <article class="perk-item">
+        <h3>100% Pambuk Organik</h3>
+        <p>Materiale të zgjedhura me cilësi maksimale.</p>
+      </article>
+
+      <article class="perk-item">
+        <h3>Dërgesa 24-48h</h3>
+        <p>Transport i shpejtë në Kosovë, Shqipëri dhe Maqedoni.</p>
+      </article>
+
+      <article class="perk-item">
+        <h3>Pagesa në Dorë</h3>
+        <p>Paguaj kur ta pranosh porosinë.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 ZIZU WEAR. Të gjitha të drejtat e rezervuara.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
