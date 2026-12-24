@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ZIZU WEAR | Koleksioni</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <a href="index.html" class="logo">ZIZU WEAR</a>
+    <nav>
+      <ul>
+        <li><a href="index.html">Ballina</a></li>
+        <li><a href="products.html" class="active">Koleksioni</a></li>
+        <li><a href="about.html">Rreth Nesh</a></li>
+        <li><a href="login.html">Hyrja</a></li>
+        <li><a href="register.html">Regjistrimi</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="catalog-main">
+    <section class="catalog-hero">
+      <span class="catalog-kicker">ZIZU WEAR · ARCHIVE 01</span>
+      <h1>Koleksioni</h1>
+      <p>Veshje streetwear minimaliste me 100% pambuk organik heavyweight.</p>
+    </section>
+
+    <section class="catalog-controls">
+      <input type="text" id="searchInput" class="catalog-search" placeholder="Kërko produktin...">
+
+      <div class="filter-pills" id="categoryFilters">
+        <button class="pill active" data-category="all">Të gjitha</button>
+        <button class="pill" data-category="tshirt">T-Shirts</button>
+        <button class="pill" data-category="hoodie">Hoodies</button>
+        <button class="pill" data-category="pants">Pantallona</button>
+      </div>
+
+      <div class="control-right">
+        <select id="sortSelect" class="catalog-select">
+          <option value="default">Sorto sipas</option>
+          <option value="price-asc">Çmimi: Nga më i ulëti</option>
+          <option value="price-desc">Çmimi: Nga më i larti</option>
+          <option value="name-asc">Emri: A - Z</option>
+        </select>
+
+        <select id="perPageSelect" class="catalog-select">
+          <option value="3">3 për faqe</option>
+          <option value="6" selected>6 për faqe</option>
+          <option value="9">9 për faqe</option>
+        </select>
+      </div>
+    </section>
+
+    <section class="catalog-grid-wrapper">
+      <div class="catalog-grid" id="catalogGrid">
+
+        <article class="zizu-card" data-category="tshirt" data-price="25" data-name="Zizu Classic White Tee">
+          <div class="zizu-card-img">
+            <span class="zizu-badge">Bestseller</span>
+            <img src="images/white-tee.jpg" alt="Zizu Classic White Tee">
+          </div>
+          <div class="zizu-card-body">
+            <span class="zizu-category">T-Shirts</span>
+            <h3>Zizu Classic White Tee</h3>
+            <p>100% pambuk organik heavyweight 240gsm me prerje moderne boxy.</p>
+            <div class="zizu-card-footer">
+              <span class="zizu-price">25.00 €</span>
+              <button class="zizu-add-btn" onclick="alert('U shtua në shportë!')">Shto në Shportë</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="zizu-card" data-category="hoodie" data-price="45" data-name="Zizu Noir Oversized Hoodie">
+          <div class="zizu-card-img">
+            <span class="zizu-badge">New</span>
+            <img src="images/black-hoodie.jpg" alt="Zizu Noir Oversized Hoodie">
+          </div>
+          <div class="zizu-card-body">
+            <span class="zizu-category">Hoodies</span>
+            <h3>Zizu Noir Oversized Hoodie</h3>
+            <p>Brendësi e butë fleece, kapuç i dyfishtë dhe logo beige ZIZU.</p>
+            <div class="zizu-card-footer">
+              <span class="zizu-price">45.00 €</span>
+              <button class="zizu-add-btn" onclick="alert('U shtua në shportë!')">Shto në Shportë</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="zizu-card" data-category="pants" data-price="40" data-name="Zizu Urban Cargo Pants">
+          <div class="zizu-card-img">
+            <span class="zizu-badge">Limited</span>
+            <img src="images/cargo-pants.jpg" alt="Zizu Urban Cargo Pants">
+          </div>
+          <div class="zizu-card-body">
+            <span class="zizu-category">Pantallona</span>
+            <h3>Zizu Urban Cargo Pants</h3>
+            <p>Pantallona cargo ngjyrë ulliri me xhepa funksionalë anësorë.</p>
+            <div class="zizu-card-footer">
+              <span class="zizu-price">40.00 €</span>
+              <button class="zizu-add-btn" onclick="alert('U shtua në shportë!')">Shto në Shportë</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="zizu-card" data-category="tshirt" data-price="28" data-name="Zizu Essential Tee V2">
+          <div class="zizu-card-img">
+            <span class="zizu-badge">New</span>
+            <img src="images/white-tee.jpg" alt="Zizu Essential Tee V2" class="img-tone-warm">
+          </div>
+          <div class="zizu-card-body">
+            <span class="zizu-category">T-Shirts</span>
+            <h3>Zizu Essential Tee V2</h3>
+            <p>Bluzë minimaliste për kombinim të lehtë në çdo sezon.</p>
+            <div class="zizu-card-footer">
+              <span class="zizu-price">28.00 €</span>
+              <button class="zizu-add-btn" onclick="alert('U shtua në shportë!')">Shto në Shportë</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="zizu-card" data-category="hoodie" data-price="49" data-name="Zizu Heavyweight Hoodie">
+          <div class="zizu-card-img">
+            <span class="zizu-badge">Bestseller</span>
+            <img src="images/black-hoodie.jpg" alt="Zizu Heavyweight Hoodie" class="img-tone-mirror">
+          </div>
+          <div class="zizu-card-body">
+            <span class="zizu-category">Hoodies</span>
+            <h3>Zizu Heavyweight Hoodie</h3>
+            <p>Pëlhurë e trashë dhe e rehatshme për ditët e ftohta.</p>
+            <div class="zizu-card-footer">
+              <span class="zizu-price">49.00 €</span>
+              <button class="zizu-add-btn" onclick="alert('U shtua në shportë!')">Shto në Shportë</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="zizu-card" data-category="pants" data-price="44" data-name="Zizu Tactical Cargo">
+          <div class="zizu-card-img">
+            <span class="zizu-badge">New</span>
+            <img src="images/cargo-pants.jpg" alt="Zizu Tactical Cargo" class="img-tone-cool">
+          </div>
+          <div class="zizu-card-body">
+            <span class="zizu-category">Pantallona</span>
+            <h3>Zizu Tactical Cargo</h3>
+            <p>Prerje e gjerë streetwear me detaje minimale ZIZU.</p>
+            <div class="zizu-card-footer">
+              <span class="zizu-price">44.00 €</span>
+              <button class="zizu-add-btn" onclick="alert('U shtua në shportë!')">Shto në Shportë</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <div class="pagination-bar" id="paginationBar"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 ZIZU WEAR. Të gjitha të drejtat e rezervuara.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/catalog.js"></script>
+</body>
+</html>
